@@ -1,0 +1,205 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#f2f2f2;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+    padding:20px;
+}
+
+.container{
+    width:100%;
+    max-width:500px;
+}
+
+.card{
+    background:white;
+    border-radius:20px;
+    padding:30px;
+    box-shadow:0 15px 40px rgba(0,0,0,.12);
+    animation:fadeIn .6s ease;
+}
+
+.logo{
+    text-align:center;
+    margin-bottom:25px;
+}
+
+.logo img{
+    width:90px;
+    margin-bottom:10px;
+}
+
+.logo h1{
+    color:#d71920;
+    font-size:34px;
+    font-weight:700;
+}
+
+.logo p{
+    color:#666;
+    margin-top:8px;
+}
+
+.inputBox{
+    margin-top:25px;
+}
+
+.inputBox label{
+    display:block;
+    margin-bottom:10px;
+    font-weight:600;
+    color:#333;
+}
+
+.inputBox input{
+    width:100%;
+    padding:18px;
+    border:2px solid #ddd;
+    border-radius:12px;
+    font-size:22px;
+    transition:.3s;
+    outline:none;
+}
+
+.inputBox input:focus{
+    border-color:#d71920;
+}
+
+button{
+    width:100%;
+    margin-top:20px;
+    background:#d71920;
+    color:white;
+    border:none;
+    border-radius:12px;
+    padding:18px;
+    font-size:18px;
+    font-weight:600;
+    cursor:pointer;
+    transition:.3s;
+}
+
+button:hover{
+    transform:translateY(-2px);
+    background:#bf1118;
+}
+
+#erreur{
+    margin-top:15px;
+    color:#d71920;
+    text-align:center;
+    font-weight:600;
+}
+
+.resultat{
+    margin-top:30px;
+    background:#fafafa;
+    border-radius:15px;
+    padding:20px;
+    border:1px solid #e5e5e5;
+}
+
+.resultat h2{
+    text-align:center;
+    margin-bottom:20px;
+    color:#222;
+}
+
+.ligne{
+    display:flex;
+    justify-content:space-between;
+    margin:14px 0;
+    font-size:16px;
+}
+
+.ligne strong{
+    color:#d71920;
+}
+
+hr{
+    margin:20px 0;
+    border:none;
+    border-top:1px solid #ddd;
+}
+
+.mad{
+    text-align:center;
+}
+
+.mad p{
+    color:#666;
+    margin-bottom:10px;
+}
+
+.mad h1{
+    color:#0c8c43;
+    font-size:42px;
+}
+
+.btnWhatsapp{
+    display:block;
+    margin-top:25px;
+    text-align:center;
+    text-decoration:none;
+    background:#25D366;
+    color:white;
+    padding:18px;
+    border-radius:12px;
+    font-size:18px;
+    font-weight:600;
+    transition:.3s;
+}
+
+.btnWhatsapp:hover{
+    background:#20ba5a;
+    transform:translateY(-2px);
+}
+
+.footer{
+    margin-top:25px;
+    text-align:center;
+    color:#777;
+    font-size:14px;
+}
+
+@keyframes fadeIn{
+
+from{
+opacity:0;
+transform:translateY(20px);
+}
+
+to{
+opacity:1;
+transform:translateY(0);
+}
+
+}
+
+@media(max-width:500px){
+
+.card{
+padding:20px;
+}
+
+.logo h1{
+font-size:28px;
+}
+
+.mad h1{
+font-size:34px;
+}
+
+.inputBox input{
+font-size:20px;
+}
+
+}

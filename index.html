@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Your Money - Simulateur</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="card">
+
+<div class="logo">
+
+<img src="logo.jpeg" alt="Your Money">
+
+<h1>Your Money</h1>
+
+<p>Simulateur de transfert Gabon 🇬🇦 → Maroc 🇲🇦</p>
+
+</div>
+
+<div class="inputBox">
+
+<label>Montant envoyé (FCFA)</label>
+
+<input
+type="text"
+id="montant"
+placeholder="Ex : 300 000">
+
+</div>
+
+<button id="calculer">
+
+Simuler le transfert
+
+</button>
+
+<div id="erreur"></div>
+
+<div class="resultat">
+
+<h2>Détail de l'opération</h2>
+
+<div class="ligne">
+
+<span>Montant envoyé</span>
+
+<strong id="mInitial">0 FCFA</strong>
+
+</div>
+
+<div class="ligne">
+
+<span>Pourcentage des frais</span>
+
+<strong id="pourcentage">0 %</strong>
+
+</div>
+
+<div class="ligne">
+
+<span>Frais</span>
+
+<strong id="frais">0 FCFA</strong>
+
+</div>
+
+<div class="ligne">
+
+<span>Montant net</span>
+
+<strong id="net">0 FCFA</strong>
+
+</div>
+
+<hr>
+
+<div class="mad">
+
+<p>🇲🇦 Le bénéficiaire recevra</p>
+
+<h1 id="mad">
+
+0 MAD
+
+</h1>
+
+</div>
+
+</div>
+
+<a
+
+id="whatsapp"
+
+target="_blank"
+
+class="btnWhatsapp">
+
+Contacter sur WhatsApp
+
+</a>
+
+<div class="footer">
+
+Taux utilisé : 1 FCFA = 0,015 MAD
+
+</div>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
